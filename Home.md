@@ -2,6 +2,7 @@
 | module | Source | Dependencies |
 |---|---|---|
 | kano | [kano-toolset](https://github.com/bggardner/kano-toolset) | kano.notifications |
+| kano_i18n | [kano-i18n](https://github.com/bggardner/kano-i18n) | |
 | kano_profile | [kano-profile](http://dev.kano.me/archive-stretch/pool/main/k/kano-profile/kano-profile_4.3.3-0-0.20191004build2_all.deb) | kano_profile_gui |
 | kano_profile_gui | [kano-profile](http://dev.kano.me/archive-stretch/pool/main/k/kano-profile/kano-profile_4.3.3-0-0.20191004build2_all.deb) | |
 | kano.notifications | [kano-widgets](http://dev.kano.me/archive-stretch/pool/main/k/kano-widgets/kano-widgets_4.2.1-0.20190123build3_all.deb) | |
