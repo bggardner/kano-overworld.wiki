@@ -3,11 +3,14 @@
 |---|---|---|
 | kano | [kano-toolset](https://github.com/bggardner/kano-toolset) | kano.notifications, kano_i18n |
 | kano.notifications | [kano-widgets](http://dev.kano.me/archive-stretch/pool/main/k/kano-widgets/kano-widgets_4.2.1-0.20190123build3_all.deb) | |
-| kano_blocks | [kano-blocks](http://dev.kano.me/archive-stretch/pool/main/k/kano-blocks/kano-blocks_4.3.0-0-0.20190703_all.deb) | kano_profile, kano_webengine |
+| kano_avatar | [kano-profile](http://dev.kano.me/archive-stretch/pool/main/k/kano-profile/kano-profile_4.3.3-0-0.20191004build2_all.deb) | kano_content |
+| kano_blocks | [kano-blocks](http://dev.kano.me/archive-stretch/pool/main/k/kano-blocks/kano-blocks_4.3.0-0-0.20190703_all.deb) | kano_profile, kano_webengine, kano_world |
+| kano_content | [kano-content](http://dev.kano.me/archive-stretch/pool/main/k/kano-content/kano-content_2.2.0-2.20161020_all.deb)
 | kano_i18n | [kano-i18n](https://github.com/bggardner/kano-i18n) | |
-| kano_profile | [kano-profile](http://dev.kano.me/archive-stretch/pool/main/k/kano-profile/kano-profile_4.3.3-0-0.20191004build2_all.deb) | kano_profile_gui |
+| kano_profile | [kano-profile](http://dev.kano.me/archive-stretch/pool/main/k/kano-profile/kano-profile_4.3.3-0-0.20191004build2_all.deb) | kano_avatar, kano_profile_gui |
 | kano_profile_gui | [kano-profile](http://dev.kano.me/archive-stretch/pool/main/k/kano-profile/kano-profile_4.3.3-0-0.20191004build2_all.deb) | |
 | kano_webengine | [kano-webengine](http://dev.kano.me/archive-stretch/pool/main/k/kano-webengine/kano-webengine_4.3.2-0-0.20191010build2_armhf.deb) | kano |
+| kano_world | [kano-profile](http://dev.kano.me/archive-stretch/pool/main/k/kano-profile/kano-profile_4.3.3-0-0.20191004build2_all.deb) | |
 | linux_story | [terminal-quest](https://github.com/bggardner/terminal-quest) | kano, kano_i18n, kano_profile |
 | (make-pong) | [make-pong](https://github.com/bggardner/make-pong) | kano_blocks, kano_profile |
 
